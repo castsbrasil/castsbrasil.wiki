@@ -19,3 +19,10 @@
 * Issue: [#30](https://github.com/RubyCastsBrasil/RubyCastsBrasil/issues/30)
 * Resolução: Definir as milestones iniciais de acordo com o RoadMap e definir funcionalidades na medida que for abrindo/fechando as milestones.
 * Motivo: Diminuição do tempo necessário de planejamento antes de começar a desenvolver sem perder o foco (milestones)
+
+## Utilização de Serviços de Hosting de vídeos
+* Issue: [#41](https://github.com/RubyCastsBrasil/RubyCastsBrasil/issues/41)
+* Resolução: Utilizar serviçoes de hospedagem de vídeo e disponibilizar para o usuário 2 opções:
+  * Colocar a url do vídeo (Préviamente upado para algum serviço)
+  * Escolher um serviço no momento de criação para que o vídeo seja upado.
+* Motivo: Diminuição da carga no servidor (recursos).
