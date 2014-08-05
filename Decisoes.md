@@ -27,7 +27,7 @@
   * Escolher um serviço no momento de criação para que o vídeo seja upado.
 * Motivo: Diminuição da carga no servidor (recursos).
 
-## Utilização de Serviços de Hosting de vídeos
+## Complexidade e Usabilidade na Autenticação
 * Issue: [#49](https://github.com/RubyCastsBrasil/RubyCastsBrasil/issues/49)
 * Resolução: Diminuir a quantidade de autenticadores Sociais:
   * Remover autenticação pela twitter, facebook e linkedin
