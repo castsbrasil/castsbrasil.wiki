@@ -26,3 +26,10 @@
   * Colocar a url do vídeo (Préviamente upado para algum serviço)
   * Escolher um serviço no momento de criação para que o vídeo seja upado.
 * Motivo: Diminuição da carga no servidor (recursos).
+
+## Utilização de Serviços de Hosting de vídeos
+* Issue: [#49](https://github.com/RubyCastsBrasil/RubyCastsBrasil/issues/49)
+* Resolução: Diminuir a quantidade de autenticadores Sociais:
+  * Remover autenticação pela twitter, facebook e linkedin
+  * Manter Login pelo github e por email
+* Motivo: Simplificação do sistema a nível de código e da experiência do usuário
