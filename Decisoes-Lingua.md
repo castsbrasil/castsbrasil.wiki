@@ -1,0 +1,3 @@
+* Issue: [#56](https://github.com/RubyCastsBrasil/RubyCastsBrasil/issues/56)
+* Resolução: Utilizar inglês somente para código
+* Motivo: Como a intuito do projeto e disponibilizar conteúdo em português faz sentido que o projeto todo seja em português com excessão do código que será em inglês pois o framework (Rails) funciona muito bem em inglês sem precisar trabalhar com inflectors como é no caso do Português.
