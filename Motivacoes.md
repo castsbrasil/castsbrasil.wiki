@@ -1,0 +1,5 @@
+* Se o sistema for bem utilizado pela comunidade, ao postar casts de qualidade, você estará mostrando para a comunidade que tem conhecimento assim como você faz quando contribui no github. Só que com o cast você mostra na prática, não só o código. Eu vejo isso como uma oportunidade até para quem ja cria casts em seus próprios sites postar em uma plataforma mais bem visitada e mais bem visualizada.
+* Possibilidade de compartilhar conhecimentos que com o github não são tão possíveis, como deploy e afim. Sempre tem gente com dúvida em relação a deploy. É uma forma de se apontar na comunidade como alguém que tem esse conhecimento e ser reconhecido por isso.
+* capacitação do geral da galera, assim menor a chance de pegarmos códigos ruins ou a galera ficar estagnada simplesmente por não saber que dá pra fazer as coisas de um jeito melhor.
+* descontos em serviços a partir de parcerias
+* parcerias com empresas para conseguir premiações como visitas, treinamentos e até trabalhos
