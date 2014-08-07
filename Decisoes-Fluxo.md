@@ -1,5 +1,6 @@
 * Issue: [#45](https://github.com/RubyCastsBrasil/RubyCastsBrasil/issues/45)
 * Resolução: 
+
 > 1 - **Procurar e assistis casts**
 
 * Isso ja foi até mencionado na issue #31 pelo @lucasmpereira e eu acho bem válido termos um esquema de categorias e tags para facilitar a navegação pelo site e encontrar casts relacionados a certo assunto em específico.
