@@ -1,5 +1,10 @@
-* Se o sistema for bem utilizado pela comunidade, ao postar casts de qualidade, você estará mostrando para a comunidade que tem conhecimento assim como você faz quando contribui no github. Só que com o cast você mostra na prática, não só o código. Eu vejo isso como uma oportunidade até para quem ja cria casts em seus próprios sites postar em uma plataforma mais bem visitada e mais bem visualizada.
-* Possibilidade de compartilhar conhecimentos que com o github não são tão possíveis, como deploy e afim. Sempre tem gente com dúvida em relação a deploy. É uma forma de se apontar na comunidade como alguém que tem esse conhecimento e ser reconhecido por isso.
-* capacitação do geral da galera, assim menor a chance de pegarmos códigos ruins ou a galera ficar estagnada simplesmente por não saber que dá pra fazer as coisas de um jeito melhor.
-* descontos em serviços a partir de parcerias
-* parcerias com empresas para conseguir premiações como visitas, treinamentos e até trabalhos
+# Por que eu devo criar um screencast?
+
+* Para mostrar para a comunidade que você tem conhecimento. É o mesmo que uma contribuição no github, só que na prática, **ao vivo**. 
+* Para compartilhar conhecimentos que não são diretamente relacionados a código, como deploy.
+* Para compartilhar conhecimento de uma forma mais simples, que não gere tantas dúvidas e que a pessoa consegue ver o passo a passo mais fácilmente.
+
+# Por que usar a plataforma e não minha própria solução/website?
+
+* Por que o alcance do seu trabalho terá um alcance muito maior na plataforma dado a quantidade de pessoas ativas/utilizando diariamente.
+* A plataforma é gerenciada pela própria comunidade, o que atrai muitas pessoas para colaborar e por fim mais usuários para visualizar seus casts sem que você tenha que fazer um serviço de divulgação pois a comunidade ja está ligada no que acontece aqui.
