@@ -1,4 +1,4 @@
-* [Banco de Dados para Desenvolvimento](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisões-BancoDeDadosDesenvolvimento)
+* [Banco de Dados para Desenvolvimento](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-BancoDeDadosDesenvolvimento)
 * [Podcasts](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-AdicionarPodcasts)
 * [Escopo](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-Escopo)
 * [Filosofia de Desenvolvimento](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-FilosofiaDesenvolvimento)
