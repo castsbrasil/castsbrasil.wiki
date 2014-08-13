@@ -1,1 +1,1 @@
-Welcome to the RubyCastsBrasil wiki!
+Bem vindo ao wiki do RubyCastsBrasil!
