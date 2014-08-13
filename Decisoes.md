@@ -7,3 +7,4 @@
 * [Lingua](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-Lingua)
 * [Fluxo](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-Fluxo)
 * [Tempo Limite para Decisão](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-TempoLimiteDecisao)
+* [servico de Hosting](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-ServicodeHosting)
