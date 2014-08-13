@@ -1,0 +1,1 @@
+* [Como fazer um bom Cast](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Como-fazer-um-bom-cast)
