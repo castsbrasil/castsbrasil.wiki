@@ -1,5 +1,5 @@
 * [Decisoes](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes)
-* [Guias](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Guias)
 * [Funcionalidades](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Funcionalidades)
+* [Guias](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Guias)
 * [Motivações](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Motivacoes)
 * [RoadMap](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/RoadMap)
