@@ -1,5 +1,6 @@
 * [Autenticação](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-Autenticacao)
 * [Banco de Dados para Desenvolvimento](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-BancoDeDadosDesenvolvimento)
+* [Direitos Autorais](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-DireitosAutorais)
 * [Escopo](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-Escopo)
 * [Filosofia de Desenvolvimento](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-FilosofiaDesenvolvimento)
 * [Fluxo](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-Fluxo)
