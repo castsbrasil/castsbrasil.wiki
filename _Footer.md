@@ -1,1 +1,1 @@
-![RubyCastsBrasil](https://github.com/RubyCastsBrasil/RubyCastsBrasil/blob/master/logos/RUBY1.png)
+![RubyCastsBrasil](https://raw.githubusercontent.com/RubyCastsBrasil/RubyCastsBrasil/master/logos/RUBY.png)
