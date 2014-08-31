@@ -6,6 +6,7 @@
 * [Filosofia de Desenvolvimento](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-FilosofiaDesenvolvimento)
 * [Fluxo](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-Fluxo)
 * [Hosting dos Casts](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-HostingCasts)
+* [Máquina de Estados dos Casts](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-MaquinaDeEstadosDosCasts)
 * [Lingua](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-Lingua)
 * [Plataforma OpenLMS](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-PlataformaOpenLMS)
 * [Podcasts](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-AdicionarPodcasts)
