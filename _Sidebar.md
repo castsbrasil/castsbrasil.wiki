@@ -3,3 +3,4 @@
 * [Guias](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Guias)
 * [Motivações](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Motivacoes)
 * [RoadMap](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/RoadMap)
+* [Ambiente de Trabalho](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Ambiente-de-Trabalho)
