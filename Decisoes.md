@@ -8,6 +8,7 @@
 * [Fluxo](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-Fluxo)
 * [Hosting dos Casts](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-HostingCasts)
 * [Máquina de Estado](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-MaquinaDeEstado)
+* [Nome do Usuário](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-NomeDeUsuario)
 * [Lingua](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-Lingua)
 * [Plataforma OpenLMS](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-PlataformaOpenLMS)
 * [Podcasts](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-AdicionarPodcasts)
