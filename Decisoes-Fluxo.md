@@ -1,14 +1,14 @@
 * Issue: [#45](https://github.com/RubyCastsBrasil/RubyCastsBrasil/issues/45)
 * Resolução: 
 
-> 1 - **Procurar e assistis casts**
+> 1 - **Procurar e assistir casts**
 
 * Isso ja foi até mencionado na issue #31 pelo @lucasmpereira e eu acho bem válido termos um esquema de categorias e tags para facilitar a navegação pelo site e encontrar casts relacionados a certo assunto em específico.
 * Acredito que os casts poderiam ser assistidos no site mesmo usando algum player *embed*.
 
 > 2 - **Postar um cast**
 
-* Como ja foi definido na issue #41 a gente vai usar um serviçõ de hospedagem de vídeos mas eu acho interessante a gente dar a opção do cara postar o link ou ja conseguir fazer o upload para um desses serviços suportados a partir do próprio sistema.
+* Como ja foi definido na issue #41 a gente vai usar um serviço de hospedagem de vídeos mas eu acho interessante a gente dar a opção do cara postar o link ou ja conseguir fazer o upload para um desses serviços suportados a partir do próprio sistema.
 
 > 3 - **Mecanismo de aprovação de cast (por pontos e por alguém com permissões)**
 
