@@ -13,5 +13,5 @@
 * [Plataforma OpenLMS](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-PlataformaOpenLMS)
 * [Podcasts](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-AdicionarPodcasts)
 * [Servico de Hosting](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-ServicodeHosting)
+* [Sugestões de Temas](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-Sugestoes-de-Temas)
 * [Tempo Limite para Decisão](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-TempoLimiteDecisao)
-* [Sugestão de Temas](https://github.com/RubyCastsBrasil/RubyCastsBrasil/wiki/Decisoes-Sugest%C3%B5es-de-Temas)
