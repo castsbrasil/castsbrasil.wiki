@@ -8,4 +8,4 @@
 
 * 5 de Novembro de 2014
   * Essa data marca os 100 likes do projeto no github
-  * Agradecimentos todos que participaram e ajudaram o projeto de alguma forma. Em especial ao [@pragmaticivan](https://github.com/pragmaticivan) pelo trabalho de marketing.
+  * Agradecimentos a todos que participaram e ajudaram o projeto de alguma forma. Em especial ao [@pragmaticivan](https://github.com/pragmaticivan) pelo trabalho de marketing.
