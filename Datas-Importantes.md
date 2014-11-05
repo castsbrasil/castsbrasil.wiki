@@ -7,5 +7,5 @@
     * [@pragmaticivan](https://github.com/pragmaticivan) pelo coding.
 
 * 5 de Novembro de 2014
-  * Essa data marca os 100 likes do projeto no github
+  * Essa data marca os [100 likes](https://github.com/RubyCastsBrasil/RubyCastsBrasil/stargazers) do projeto no github
   * Agradecimentos a todos que participaram e ajudaram o projeto de alguma forma. Em especial ao [@pragmaticivan](https://github.com/pragmaticivan) pelo trabalho de marketing.
