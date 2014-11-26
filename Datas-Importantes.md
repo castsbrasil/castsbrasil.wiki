@@ -1,3 +1,7 @@
+* 1 de junho de 2014
+  * Pontapé inicial do projeto no github
+  * Agradecimentos ao [@rafaelfragosom](https://github.com/rafaelfragosom)
+
 * 23 de Setembro de 2014
   * Primeira cara do projeto sendo deployada no [heroku](http://rubycastsbrasil.herokuapp.com/)
   * Issue/Pull Request relacionado: [#93](https://github.com/RubyCastsBrasil/RubyCastsBrasil/pull/93)
